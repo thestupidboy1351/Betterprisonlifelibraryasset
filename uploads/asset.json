@@ -68,7 +68,9 @@
                     "Logo": "468611172",
                     "Prisoner team icon": "99519095539896",
                     "Bus stop sign": "69299747",
-                    "Guard team icon": "124901910829010"
+                    "Guard team icon": "124901910829010",
+                    "Button-fade 1": "267232285",
+                    "Button-fade 2": "267229948"
                 },
                 "Miscellaneous": {
                     "Crosshair": "98794608762931",
@@ -78,7 +80,8 @@
                     "Handcuff cursor 1": "289707987",
                     "Handcuff cursor 2": "287102630",
                     "Key card texture": "125992344861781",
-                    "Weights": "122333759"
+                    "Weights": "122333759",
+                    "Electrical fence warning ": "456350293"
                 },
                 "Food textures": {
                     "Soda can texture": "10470600",
@@ -87,7 +90,8 @@
                 },
                 "UI": {
                     "Mobile thing": "105570925653929",
-                    "Gun icon atlas": "93481383611512"
+                    "Gun icon atlas": "93481383611512",
+                    "Riot-shield, Shield icon": "140730850096891"
                 }
             },
             "Environment": {
@@ -125,6 +129,17 @@
                 "Mafia vest texture": "125957035805244",
                 "Riot shield": "82265116",
                 "Swat vest texture": "109229529"
+            },
+            "Clothing": {
+                "Police-pants": "86225292009619",
+                "Police-shirt": "106725875262965",
+                "Police-cap": "1028787",
+                "SWAT-pants": "121354863881202",
+                "SWAT-shirt": "101663889915762",
+                "SWAT-helmet": "85230917408214",
+                "SWAT-mask": "1309894",
+                "Prisoner-pants": "106405765",
+                "Prisoner-shirts": "106405750"
             }
         }
     },
@@ -184,13 +199,7 @@
             "Clothing": {
                 "Police Cap": "1028788",
                 "SWAT Hat": "25648271",
-                "SWAT Mask": "1286427",
-                "Police pants": "86225292009619",
-                "Police shirt": "106725875262965",
-                "SWAT pants": "121354863881202",
-                "SWAT shirt": "101663889915762",
-                "Prisoner pants": "106405765",
-                "Prisoner shirt": "106405750"
+                "SWAT Mask": "1286427"
             },
             "Food": {
                 "Soda can": "10470609",
@@ -198,6 +207,10 @@
                 "Dinner": "209701007",
                 "Lunch": "209701005",
                 "Breakfast": "209701000"
+            },
+            "Miscellaneous": {
+                "Plant pot": "216855475",
+                "Plant": "1091940"
             }
         }
         },
