@@ -123,6 +123,9 @@
                     "C4": "87643737848206",
                     "C4 button": "99099028489147",
                     "Unsure if their swapped textures, ill check it out later.": "124812262169382"
+                },
+                "Bolt-action sniper": {
+                    "Sniper reticle": "132742809134339"
                 }
             },
             "Equipment": {
@@ -223,7 +226,7 @@
         },
         {
             "Animations": {
-                "Melee": {
+                "Punch": {
                     "Punch animation 1": "484926359",
                     "Punch animation 2": "484200742"
                 },
@@ -236,23 +239,23 @@
                     "Crawl idle": "481089053",
                     "Crawl active": "481088553"
                 },
-                "Offensive": {
+                "Animations from knifes or guns that hurt you": {
                     "Stab": "275012308",
                     "Shoot": "389472570",
                     "Shotgun shoot": "405194080",
                     "Sniper shoot": "83690472549256"
                 },
-                "Resurgence": {
+                "Reloading animations": {
                     "Generic reload": "388723916",
                     "Shotgun reload": "405212265",
                     "Revolver reload": "113267949064300",
                     "Sniper reload i think": "131326339350805"
                 },
-                "Posturing": {
+                "Idle gun animations": {
                     "Generic gun hold": "388726667",
                     "Generic gun equip": "107176344504758"
                 },
-                "Passive": {
+                "Eating animations": {
                     "Eating": "176036458",
                     "Eating a snack": "111090572475133"
                 }
