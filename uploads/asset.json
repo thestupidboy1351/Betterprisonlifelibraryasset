@@ -191,7 +191,8 @@
             },
             "Equipment": {
                 "Tools": {
-                    "Handcuffs": "88046657"
+                    "Handcuffs": "88046657",
+                    "Keycard mesh": "131941452812197"
                 },
                 "Protection": {
                     "Riot shield": "82265009",
@@ -213,7 +214,11 @@
             },
             "Miscellaneous": {
                 "Plant pot": "216855475",
-                "Plant": "1091940"
+                "Plant": "1091940",
+                "Refridgerator": "230860042",
+                "Table": "248340028",
+                "Crate with another crate on top of it": "226132045",
+                "Singular crate": "226132040"
             }
         }
         },
